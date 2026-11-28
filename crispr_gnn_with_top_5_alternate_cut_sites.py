@@ -16,7 +16,8 @@ The top-5 head is experimental. Confidence is a 30-way softmax score, so a unifo
 """
 
 # Install required libraries
-!pip install torch torch-geometric pandas openpyxl matplotlib seaborn mlflow
+## Install deps first: pip install torch torch-geometric pandas openpyxl matplotlib seaborn mlflow
+## Colab left a !pip line in this .py export; that is not valid Python, so it is a comment only.
 
 # Import required libraries
 import pandas as pd
@@ -206,7 +207,8 @@ except ImportError:
 Loads the pre-processed 34,582 sgRNA graph dataset and prepares the GraphSAGE model for top-5 cut site prediction. The validation set (6,917 sequences) is processed in batches of 32 to optimize GPU memory usage while maintaining prediction accuracy. Sequence position mapping is established to convert model indices to actual nucleotide cut positions, ensuring biological relevance of the top-5 outputs."""
 
 # Install required libraries
-!pip install torch torch-geometric pandas openpyxl matplotlib seaborn mlflow
+## Install deps first: pip install torch torch-geometric pandas openpyxl matplotlib seaborn mlflow
+## Colab left a !pip line in this .py export; that is not valid Python, so it is a comment only.
 
 # Import required libraries
 import pandas as pd
